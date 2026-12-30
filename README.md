@@ -1,0 +1,1 @@
+For admob mostly
